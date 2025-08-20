@@ -63,7 +63,7 @@ Faturamento Total: R$ 26511.13
 Item Mais Vendido: Massa (1519 unidades)
 
 Faturamento por Categoria:
-  - Sobremesa   : R$ 8605.32
-  - Prato Principal      : R$ 9331.76
-  - Entrada   : R$ 8574.05
+  - Sobremesa : R$ 8605.32
+  - Prato Principal : R$ 9331.76
+  - Entrada : R$ 8574.05
 ====================================
